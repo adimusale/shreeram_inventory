@@ -1,0 +1,22 @@
+# Logs and temporary files
+logs/*
+!logs/.gitkeep
+
+# User uploads
+uploads/*
+!uploads/.gitkeep
+!uploads/products/
+uploads/products/*
+!uploads/products/.gitkeep
+
+# Backups & temporary files
+*.bak
+*.tmp
+temp_cookie.txt
+cookies.txt
+.DS_Store
+Thumbs.db
+
+# IDE / Editor folders
+.vscode/
+.idea/
